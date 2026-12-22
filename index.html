@@ -152,8 +152,19 @@
           <p class="section-aside">Senior, hands-on support that can work behind your brand or alongside your existing team—scoped around the work you need covered. The focus is agencies; selected direct-advertiser projects may also be a fit.</p>
         </div>
 
+        <div class="service-choices" role="group" aria-label="What do you need covered?">
+          <p class="service-choice-heading">What do you need covered?</p>
+          <div class="service-choice-list">
+            <button class="service-choice" type="button" data-service-choice="Programmatic trading support" aria-pressed="false">My team is stretched</button>
+            <button class="service-choice" type="button" data-service-choice="White-label programmatic campaign management" aria-pressed="false">I need delivery under our brand</button>
+            <button class="service-choice" type="button" data-service-choice="DSP audits & troubleshooting" aria-pressed="false">Something is off in a DSP</button>
+            <button class="service-choice" type="button" data-service-choice="Programmatic planning & strategy" aria-pressed="false">We need a plan</button>
+            <button class="service-choice" type="button" data-service-choice="DSP onboarding & team training" aria-pressed="false">The team needs DSP skills</button>
+          </div>
+        </div>
+
         <div class="service-grid primary-service-grid">
-          <article class="service-card primary-service" data-reveal>
+          <article class="service-card primary-service" data-reveal data-service-card="White-label programmatic campaign management">
             <div class="service-card-top"><span class="service-number">CORE PARTNERSHIP · 01</span><span class="service-icon" aria-hidden="true">◉</span></div>
             <p class="service-kicker">RECURRING CAMPAIGN DELIVERY</p>
             <h3><a href="/services/white-label-programmatic/">White-label programmatic campaign management</a></h3>
@@ -164,8 +175,9 @@
               <li>Open-marketplace and programmatic-guaranteed activity</li>
             </ul>
             <a class="service-link" href="#contact">Discuss ongoing support <span aria-hidden="true">↗</span></a>
+            <div class="service-scene white-label-scene" aria-hidden="true"><span class="agency-label">Your agency</span><span class="scene-caption">CAMPAIGN DELIVERY</span></div>
           </article>
-          <article class="service-card primary-service" data-reveal>
+          <article class="service-card primary-service" data-reveal data-service-card="Programmatic trading support">
             <div class="service-card-top"><span class="service-number">CORE PARTNERSHIP · 02</span><span class="service-icon" aria-hidden="true">↗</span></div>
             <p class="service-kicker">FLEXIBLE SPECIALIST CAPACITY</p>
             <h3><a href="/services/programmatic-trading-support/">Programmatic trading support</a></h3>
@@ -176,23 +188,24 @@
               <li>Work embedded in your existing agency workflow</li>
             </ul>
             <a class="service-link" href="#contact">Talk through a project <span aria-hidden="true">↗</span></a>
+            <div class="service-scene trading-scene" aria-hidden="true"><div class="trading-row"><span></span><span></span><span></span><span class="capacity-block"></span></div></div>
           </article>
         </div>
 
         <div class="support-services">
-          <article class="support-service" data-reveal>
+          <article class="support-service" data-reveal data-service-card="DSP audits & troubleshooting">
             <span class="support-index">03</span>
-            <div><h3><a href="/services/dsp-audits/">DSP audits & troubleshooting</a></h3><p>Review campaign setups, delivery issues, audience approaches, and account implementation. Get a clear, independent view of what to fix or investigate next.</p></div>
+            <div><h3><a href="/services/dsp-audits/">DSP audits & troubleshooting</a></h3><p>Review campaign setups, delivery issues, audience approaches, and account implementation. Get a clear, independent view of what to fix or investigate next.</p><div class="service-scene audit-scene" aria-hidden="true"><span class="scene-caption">Illustration</span><span class="audit-row">PACING</span><span class="audit-row">FREQUENCY CAP</span><span class="audit-row">INVENTORY</span></div></div>
             <a href="/services/dsp-audits/" aria-label="Learn about DSP audits and troubleshooting">↗</a>
           </article>
-          <article class="support-service" data-reveal>
+          <article class="support-service" data-reveal data-service-card="Programmatic planning & strategy">
             <span class="support-index">04</span>
-            <div><h3><a href="/services/programmatic-planning/">Programmatic planning & strategy</a></h3><p>Shape media plans, campaign approaches, audiences, and Supply Path Optimisation with independent specialist input before or during delivery.</p></div>
+            <div><h3><a href="/services/programmatic-planning/">Programmatic planning & strategy</a></h3><p>Shape media plans, campaign approaches, audiences, and Supply Path Optimisation with independent specialist input before or during delivery.</p><div class="service-scene planning-scene" aria-hidden="true"><span class="planning-block">AUDIENCE</span><span class="planning-block">CHANNEL</span><span class="planning-block">BUDGET</span></div></div>
             <a href="/services/programmatic-planning/" aria-label="Learn about programmatic planning and strategy">↗</a>
           </article>
-          <article class="support-service" data-reveal>
+          <article class="support-service" data-reveal data-service-card="DSP onboarding & team training">
             <span class="support-index">05</span>
-            <div><h3><a href="/services/dsp-training/">DSP onboarding & team training</a></h3><p>Practical help with DSP onboarding and building your team’s programmatic confidence.</p></div>
+            <div><h3><a href="/services/dsp-training/">DSP onboarding & team training</a></h3><p>Practical help with DSP onboarding and building your team’s programmatic confidence.</p><div class="service-scene training-scene" aria-hidden="true"><span class="training-dot"></span><span class="training-dot"></span><span class="training-dot"></span></div></div>
             <a href="/services/dsp-training/" aria-label="Learn about DSP onboarding and team training">↗</a>
           </article>
         </div>
@@ -201,7 +214,10 @@
       <section class="platforms section-shell" aria-label="Programmatic platform experience">
         <div class="platforms-heading"><p class="eyebrow"><span class="section-index">TOOLKIT</span> PLATFORM EXPERIENCE</p><p>Hands-on experience across DSPs—not tied to a single buying platform.</p></div>
         <ul class="platform-list">
-          <li>Display & Video 360</li><li>Amazon DSP</li><li>Adform</li><li>Other small independent DSPs</li>
+          <li><span class="platform-label">Display & Video 360</span><button class="platform-choice" type="button" aria-pressed="false">Display & Video 360</button></li>
+          <li><span class="platform-label">Amazon DSP</span><button class="platform-choice" type="button" aria-pressed="false">Amazon DSP</button></li>
+          <li><span class="platform-label">Adform</span><button class="platform-choice" type="button" aria-pressed="false">Adform</button></li>
+          <li><span class="platform-label">Other small independent DSPs</span><button class="platform-choice" type="button" aria-pressed="false">Other small independent DSPs</button></li>
         </ul>
       </section>
 
