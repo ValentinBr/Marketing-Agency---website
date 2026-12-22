@@ -184,11 +184,26 @@ button.orbit-node[aria-pressed="true"] { z-index: 5; box-shadow: 0 10px 30px rgb
 .approach-intro > p:not(.eyebrow) { max-width: 360px; margin: 25px 0 26px; color: #c1cbc2; font-size: 13px; line-height: 1.9; }
 .light-link { margin-top: 11px; border-color: rgba(245,244,239,.6); }
 .approach-steps { position: relative; z-index: 1; align-self: center; }
+.approach-progress { height: 2px; margin-bottom: 3px; background: rgba(245,244,239,.2); }
+.approach-progress span { display: block; width: 33.333%; height: 100%; background: var(--acid); transition: width .35s ease; }
 .approach-step { display: grid; grid-template-columns: 40px 1fr 20px; gap: 16px; align-items: start; padding: 24px 0; border-bottom: 1px solid rgba(245,244,239,.18); }
-.approach-step:first-child { border-top: 1px solid rgba(245,244,239,.18); }
+.approach-step:first-of-type { border-top: 1px solid rgba(245,244,239,.18); }
+.approach-step[aria-current="step"] .step-number { color: var(--paper); }
 .step-number { padding-top: 4px; color: var(--acid); font: 10px var(--mono); }
 .approach-step h3 { margin: 0 0 7px; font: 600 17px var(--display); }
 .approach-step p { max-width: 390px; margin: 0; color: #c1cbc2; font-size: 11px; line-height: 1.8; }
+.approach-step-controls { display: none; margin-top: 14px; }
+.js-enabled .approach-step-controls { display: block; }
+.approach-step .approach-brief-summary { margin: 12px 0 7px; color: #d4dacd; font-size: 10px; }
+.approach-brief-summary span { color: var(--acid); font-family: var(--mono); }
+.approach-options { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.approach-choice, .approach-next, .approach-back { min-height: 44px; padding: 9px 12px; color: var(--paper); background: rgba(245,244,239,.06); border: 1px solid rgba(245,244,239,.3); border-radius: 2px; font-size: 10px; font-weight: 600; cursor: pointer; transition: color .2s, background .2s, border-color .2s; }
+.approach-choice:focus-visible, .approach-next:focus-visible, .approach-back:focus-visible { outline-color: var(--acid); }
+.approach-choice:hover, .approach-choice[aria-pressed="true"], .approach-next { color: var(--ink); background: var(--acid); border-color: var(--acid); }
+.approach-next:hover { background: #e0f7a2; border-color: #e0f7a2; }
+.approach-back:hover { background: rgba(245,244,239,.16); }
+.approach-choice-summary { display: block; color: var(--paper); font-size: 11px; line-height: 1.7; }
+.approach-step-actions { display: flex; gap: 8px; margin-top: 12px; }
 .step-mark { color: var(--acid); font-size: 17px; transition: transform .3s; }
 .approach-step:hover .step-mark { transform: rotate(45deg); }
 .approach-decoration { position: absolute; right: -205px; bottom: -360px; width: 670px; aspect-ratio: 1; border: 1px solid rgba(210,243,107,.09); border-radius: 50%; }

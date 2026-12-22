@@ -229,9 +229,68 @@
           <a class="text-link light-link" href="#contact">Explore working together <span aria-hidden="true">↗</span></a>
         </div>
         <div class="approach-steps">
-          <article class="approach-step" data-reveal><span class="step-number">01</span><div><h3>Scope the need</h3><p>We discuss your campaigns, capacity gap, platform, and preferred way of working.</p></div><span class="step-mark" aria-hidden="true">+</span></article>
-          <article class="approach-step" data-reveal><span class="step-number">02</span><div><h3>Agree the role</h3><p>Define deliverables, access, communication, and whether support is white-label, embedded, or project-based.</p></div><span class="step-mark" aria-hidden="true">+</span></article>
-          <article class="approach-step" data-reveal><span class="step-number">03</span><div><h3>Get the work moving</h3><p>Campaigns progress within your existing workflow, with clear updates agreed at the outset.</p></div><span class="step-mark" aria-hidden="true">+</span></article>
+          <div class="approach-progress" role="progressbar" aria-label="Brief progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="33"><span></span></div>
+          <article class="approach-step" data-reveal data-approach-step="1" aria-current="step">
+            <span class="step-number">01</span>
+            <div>
+              <h3>Scope the need</h3>
+              <p>We discuss your campaigns, capacity gap, platform, and preferred way of working.</p>
+              <div class="approach-step-controls">
+                <p class="approach-brief-summary"><span>Need:</span> <output data-approach-need>Choose a service below.</output></p>
+                <div class="approach-options" role="group" aria-label="Choose a service need">
+                  <button class="approach-choice" type="button" data-approach-need-choice="Programmatic trading support" aria-pressed="false">Trading support</button>
+                  <button class="approach-choice" type="button" data-approach-need-choice="White-label programmatic campaign management" aria-pressed="false">White-label management</button>
+                  <button class="approach-choice" type="button" data-approach-need-choice="DSP audits & troubleshooting" aria-pressed="false">DSP audits</button>
+                  <button class="approach-choice" type="button" data-approach-need-choice="Programmatic planning & strategy" aria-pressed="false">Planning</button>
+                  <button class="approach-choice" type="button" data-approach-need-choice="DSP onboarding & team training" aria-pressed="false">DSP training</button>
+                </div>
+                <p class="approach-brief-summary"><span>Platform:</span> <output data-approach-platform>Choose a platform below.</output></p>
+                <div class="approach-options" role="group" aria-label="Choose a programmatic platform">
+                  <button class="approach-choice" type="button" data-approach-platform-choice="Display & Video 360" aria-pressed="false">Display & Video 360</button>
+                  <button class="approach-choice" type="button" data-approach-platform-choice="Amazon DSP" aria-pressed="false">Amazon DSP</button>
+                  <button class="approach-choice" type="button" data-approach-platform-choice="Adform" aria-pressed="false">Adform</button>
+                  <button class="approach-choice" type="button" data-approach-platform-choice="Other small independent DSPs" aria-pressed="false">Other independent DSPs</button>
+                </div>
+                <button class="approach-next" type="button" data-approach-next>Continue</button>
+              </div>
+            </div>
+            <span class="step-mark" aria-hidden="true">+</span>
+          </article>
+          <article class="approach-step" data-reveal data-approach-step="2">
+            <span class="step-number">02</span>
+            <div>
+              <h3>Agree the role</h3>
+              <p>Define deliverables, access, communication, and whether support is white-label, embedded, or project-based.</p>
+              <div class="approach-step-controls">
+                <p class="approach-brief-summary">Choose how you would like to work together.</p>
+                <div class="approach-options" role="group" aria-label="Choose a way of working">
+                  <button class="approach-choice" type="button" data-approach-role="White-label" aria-pressed="false">White-label</button>
+                  <button class="approach-choice" type="button" data-approach-role="Embedded" aria-pressed="false">Embedded</button>
+                  <button class="approach-choice" type="button" data-approach-role="Project-based" aria-pressed="false">Project-based</button>
+                </div>
+                <div class="approach-step-actions">
+                  <button class="approach-back" type="button" data-approach-back>Back</button>
+                  <button class="approach-next" type="button" data-approach-next>Continue</button>
+                </div>
+              </div>
+            </div>
+            <span class="step-mark" aria-hidden="true">+</span>
+          </article>
+          <article class="approach-step" data-reveal data-approach-step="3">
+            <span class="step-number">03</span>
+            <div>
+              <h3>Get the work moving</h3>
+              <p>Campaigns progress within your existing workflow, with clear updates agreed at the outset.</p>
+              <div class="approach-step-controls">
+                <p class="approach-brief-summary">Your choices so far:</p>
+                <output class="approach-choice-summary" aria-live="polite">Choose a need, platform, or way of working to start your brief.</output>
+                <div class="approach-step-actions">
+                  <button class="approach-back" type="button" data-approach-back>Back</button>
+                </div>
+              </div>
+            </div>
+            <span class="step-mark" aria-hidden="true">+</span>
+          </article>
         </div>
         <div class="approach-decoration" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
       </section>
