@@ -287,6 +287,16 @@ button.orbit-node[aria-pressed="true"] { z-index: 5; box-shadow: 0 10px 30px rgb
 .contact .eyebrow { color: #d4dacd; }
 .contact h2 { margin-top: 28px; font-size: clamp(54px, 7vw, 90px); }
 .contact-content > p:not(.eyebrow) { margin: 21px 0 24px; color: #c1cbc2; font-size: 13px; }
+.brief-composer { display: none; width: min(100%, 620px); gap: 9px; margin: 0 0 21px; }
+.js-enabled .brief-composer { display: grid; }
+.brief-composer label { color: var(--paper); font-size: 12px; font-weight: 600; }
+.brief-composer textarea { width: 100%; min-height: 112px; padding: 13px; resize: vertical; border: 1px solid rgba(245,244,239,.35); border-radius: 0; color: var(--paper); background: rgba(255,255,255,.06); font: 12px/1.6 var(--body); }
+.brief-composer textarea:focus-visible, .copy-message:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
+.brief-composer-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.copy-message { min-height: 44px; padding: 10px 16px; border: 1px solid rgba(245,244,239,.55); color: var(--paper); background: transparent; font: 700 11px var(--body); cursor: pointer; }
+.copy-message:hover { color: var(--ink); background: var(--acid); border-color: var(--acid); }
+.brief-composer-actions span, .copy-status { color: #c1cbc2; font-size: 11px; }
+.copy-status { min-height: 1.5em; margin: 0; }
 .contact-button { display: inline-flex; gap: 35px; align-items: center; padding: 15px 18px; color: var(--ink); background: var(--acid); font-size: 11px; font-weight: 700; transition: gap .25s, background .25s; }
 .contact-button:hover { gap: 46px; background: #e2ff91; }
 .contact-button span { font-size: 16px; }
