@@ -1,0 +1,21 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} !^programmatica\.eu$ [NC]
+  RewriteRule ^ https://programmatica.eu%{REQUEST_URI} [R=301,L,NE]
+  RewriteRule ^\.well-known/search/?$ agent-search.php [END,QSA]
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^services/([A-Za-z0-9-]+)/?$ services/$1/index.md [END,T=text/markdown]
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^$ index.md [END,T=text/markdown]
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header merge Vary Accept
+  Header always add Link "</agent-info.json>; rel=\"describedby\"; type=\"application/json\""
+  Header always add Link "</sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+</IfModule>

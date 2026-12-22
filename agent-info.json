@@ -1,0 +1,24 @@
+{
+  "name": "Programmatica",
+  "url": "https://programmatica.eu/",
+  "description": "Independent senior programmatic advertising support for media and advertising agencies.",
+  "audience": "Media and advertising agencies",
+  "services": [
+    "White-label programmatic campaign management",
+    "Programmatic trading support",
+    "DSP audits and troubleshooting",
+    "Programmatic planning and strategy",
+    "DSP onboarding and team training"
+  ],
+  "platformExperience": [
+    "Display & Video 360",
+    "Amazon DSP",
+    "Adform",
+    "Other small independent DSPs"
+  ],
+  "specialist": {
+    "name": "Margareta Marza",
+    "profile": "https://www.linkedin.com/in/margaretamarza/"
+  },
+  "contact": "https://www.linkedin.com/in/margaretamarza/"
+}

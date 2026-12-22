@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Content-Signal: ai-train=no, search=yes, ai-input=yes
+
+# Permit ChatGPT search indexing while keeping GPTBot model-training crawls disabled.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://programmatica.eu/sitemap.xml
