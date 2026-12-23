@@ -21,6 +21,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../motion.css?v=6" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -36,73 +37,79 @@
     </script>
     <script type="module" src="../../src/main.js"></script>
   </head>
-  <body>
+  <body class="service-page">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a>
       <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span></button>
       <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
-        <a href="../../#services">Services</a><a href="../../#approach">How it works</a><a href="../../#about">About</a><a class="nav-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Let’s talk <span aria-hidden="true">↗</span></a>
+        <a href="../../#services">Services</a><a href="../../#approach">How it works</a><a href="../../#about">About</a><a class="nav-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Let’s talk <span class="arrow" aria-hidden="true"></span></a>
       </nav>
     </header>
     <main id="main">
-      <section class="service-detail-hero section-shell">
-        <div>
-          <nav class="service-breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#services">Services</a><span aria-hidden="true">/</span><span aria-current="page">DSP onboarding & training</span></nav>
-          <p class="eyebrow"><span class="status-dot"></span> PRACTICAL LEARNING FOR AGENCY TEAMS</p>
-          <h1>DSP onboarding & team training</h1>
-          <p class="service-detail-lead">Help your team build confidence with programmatic platforms and campaign workflows. Onboarding and training are shaped around the platform, the team's current experience, and the work they need to do.</p>
-          <div class="service-detail-actions"><a class="hero-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Discuss training needs <span aria-hidden="true">↗</span></a><p class="service-detail-note">Format, topics, audience, and session scope are agreed before booking or preparation.</p></div>
+      <div class="film film-service" data-film data-shape="6">
+        <div class="film-stage"><canvas aria-hidden="true"></canvas></div>
+        <div class="film-scenes">
+          <section class="scene scene-hero">
+            <nav class="service-breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#services">Services</a><span aria-hidden="true">/</span><span aria-current="page">DSP onboarding & training</span></nav>
+            <p class="eyebrow"><span class="status-dot"></span> PRACTICAL LEARNING FOR AGENCY TEAMS</p>
+            <h1 aria-label="DSP onboarding & team training"><span aria-hidden="true"><span class="line"><span>DSP onboarding</span></span><span class="line"><span><em>&amp; team training</em></span></span></span></h1>
+            <p class="service-detail-lead">Help your team build confidence with programmatic platforms and campaign workflows. Onboarding and training are shaped around the platform, the team's current experience, and the work they need to do.</p>
+            <div class="service-detail-actions"><a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss training needs <span class="arrow" aria-hidden="true"></span></a><p class="service-detail-note">Format, topics, audience, and session scope are agreed before booking or preparation.</p></div>
+          </section>
         </div>
-        <aside class="service-summary-card" aria-label="A good fit when">
+      </div>
+
+      <div class="ribbon" aria-hidden="true"><div>Onboard <em>·</em> Train <em>·</em> Onboard <em>·</em> Train <em>·</em> Onboard <em>·</em> Train <em>·</em> Onboard <em>·</em> Train</div></div>
+
+      <aside class="service-summary-card section-shell" data-reveal aria-label="A good fit when">
           <p class="eyebrow"><span class="section-index">A GOOD FIT WHEN</span></p>
           <h2>Your team needs practical platform confidence.</h2>
           <p>Support a new DSP onboarding, clarify a campaign workflow, or focus team learning around the tasks your agency handles.</p>
         </aside>
-      </section>
 
       <section class="service-detail-section">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">01</span> A TAILORED SCOPE</p><h2>Start with what the team needs to do.</h2><p>Rather than assume a standard curriculum, first identify the platform, learner experience, and practical tasks that training should support.</p></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">01</span> A TAILORED SCOPE</p><h2>Start with what the team needs to do.</h2><p>Rather than assume a standard curriculum, first identify the platform, learner experience, and practical tasks that training should support.</p></div>
           <div class="service-detail-grid">
-            <article class="service-detail-item"><h3>DSP onboarding</h3><p>Introduce agreed platform concepts and operating steps relevant to your team's role and the account access available for the session.</p></article>
-            <article class="service-detail-item"><h3>Campaign workflow</h3><p>Walk through selected campaign planning, setup, delivery, or optimisation activities using examples appropriate to the brief.</p></article>
-            <article class="service-detail-item"><h3>Programmatic fundamentals</h3><p>Build shared understanding of relevant buying and campaign concepts, adapting depth to the team's existing knowledge.</p></article>
-            <article class="service-detail-item"><h3>Focused team questions</h3><p>Use team questions or recurring points of uncertainty to shape an agenda with useful, role-relevant discussion.</p></article>
+            <article class="service-detail-item" data-reveal><h3>DSP onboarding</h3><p>Introduce agreed platform concepts and operating steps relevant to your team's role and the account access available for the session.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Campaign workflow</h3><p>Walk through selected campaign planning, setup, delivery, or optimisation activities using examples appropriate to the brief.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Programmatic fundamentals</h3><p>Build shared understanding of relevant buying and campaign concepts, adapting depth to the team's existing knowledge.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Focused team questions</h3><p>Use team questions or recurring points of uncertainty to shape an agenda with useful, role-relevant discussion.</p></article>
           </div>
-          <p class="service-boundary"><strong>Possible platforms:</strong> experience includes Display & Video 360, Amazon DSP, Adform, and other small independent DSPs. Platform availability and session access must be confirmed for each engagement.</p>
+          <p class="service-boundary" data-reveal><strong>Possible platforms:</strong> experience includes Display & Video 360, Amazon DSP, Adform, and other small independent DSPs. Platform availability and session access must be confirmed for each engagement.</p>
         </div>
       </section>
 
       <section class="service-detail-section">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">02</span> HOW TO PREPARE</p><h2>Make the session relevant from the start.</h2></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">02</span> HOW TO PREPARE</p><h2>Make the session relevant from the start.</h2></div>
           <div class="service-detail-process">
-            <article class="service-detail-step"><span>01 · LISTEN</span><h3>Identify learners and goals</h3><p>Discuss who will attend, what they already know, and what they should feel more prepared to do afterwards.</p></article>
-            <article class="service-detail-step"><span>02 · DESIGN</span><h3>Agree topics and format</h3><p>Set the agenda, session length, remote or in-person format, materials, examples, and any access requirements.</p></article>
-            <article class="service-detail-step"><span>03 · LEARN</span><h3>Deliver and gather questions</h3><p>Work through the agreed topics and leave space to clarify how concepts relate to your agency's campaign workflow.</p></article>
+            <article class="service-detail-step" data-reveal><span>01 · LISTEN</span><h3>Identify learners and goals</h3><p>Discuss who will attend, what they already know, and what they should feel more prepared to do afterwards.</p></article>
+            <article class="service-detail-step" data-reveal><span>02 · DESIGN</span><h3>Agree topics and format</h3><p>Set the agenda, session length, remote or in-person format, materials, examples, and any access requirements.</p></article>
+            <article class="service-detail-step" data-reveal><span>03 · LEARN</span><h3>Deliver and gather questions</h3><p>Work through the agreed topics and leave space to clarify how concepts relate to your agency's campaign workflow.</p></article>
           </div>
-          <p class="service-boundary"><strong>Training is not platform certification:</strong> it is practical knowledge-sharing scoped to your team's needs. Any follow-up, reusable materials, or additional sessions are agreed separately.</p>
+          <p class="service-boundary" data-reveal><strong>Training is not platform certification:</strong> it is practical knowledge-sharing scoped to your team's needs. Any follow-up, reusable materials, or additional sessions are agreed separately.</p>
         </div>
       </section>
 
       <section class="faq service-detail-section" aria-labelledby="service-faq-title">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">03</span> COMMON QUESTIONS</p><h2>Before we start.</h2></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">03</span> COMMON QUESTIONS</p><h2>Before we start.</h2></div>
           <div class="faq-list">
-            <details><summary>Can you train a mixed-experience team?</summary><p>Potentially. We would discuss the participants and goals first, then agree whether one shared session or separate levels would be more useful and feasible.</p></details>
-            <details><summary>Do you provide a fixed training course?</summary><p>This offer is scoped around your needs rather than presented as a fixed accredited course. Topics, format, materials, and follow-up are agreed for each engagement.</p></details>
-            <details><summary>Can training use our own account?</summary><p>That depends on platform access, permissions, confidentiality, and the setup. We can also discuss using non-sensitive examples if live account access is not appropriate.</p></details>
+            <details data-reveal><summary>Can you train a mixed-experience team?</summary><p>Potentially. We would discuss the participants and goals first, then agree whether one shared session or separate levels would be more useful and feasible.</p></details>
+            <details data-reveal><summary>Do you provide a fixed training course?</summary><p>This offer is scoped around your needs rather than presented as a fixed accredited course. Topics, format, materials, and follow-up are agreed for each engagement.</p></details>
+            <details data-reveal><summary>Can training use our own account?</summary><p>That depends on platform access, permissions, confidentiality, and the setup. We can also discuss using non-sensitive examples if live account access is not appropriate.</p></details>
           </div>
-          <nav class="service-related" aria-label="Related services"><a href="../programmatic-planning/">Planning & strategy</a><a href="../dsp-audits/">DSP audits</a><a href="../programmatic-trading-support/">Trading support</a></nav>
+          <nav class="service-related" data-reveal aria-label="Related services"><a href="../programmatic-planning/">Planning & strategy</a><a href="../dsp-audits/">DSP audits</a><a href="../programmatic-trading-support/">Trading support</a></nav>
         </div>
       </section>
 
       <section class="service-detail-cta section-shell" aria-labelledby="service-contact-title">
         <div><h2>What does your team want to get more confident doing?</h2><p>Share the DSP, attendee experience level, and the practical questions you want a session to address.</p></div>
-        <a class="hero-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Message Margareta <span aria-hidden="true">↗</span></a>
+        <a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Email Margareta <span class="arrow" aria-hidden="true"></span></a>
       </section>
     </main>
-    <footer class="site-footer section-shell"><a class="wordmark footer-wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a><p>Independent by design. <span>Programmatic by nature.</span></p><a class="footer-link" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><span class="copyright">© <span data-current-year></span> PROGRAMMATICA</span></footer>
+    <footer class="site-footer section-shell"><a class="wordmark footer-wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a><p>Independent by design. <span>Programmatic by nature.</span></p><a class="footer-link" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">EMAIL <span class="arrow" aria-hidden="true"></span></a><span class="copyright">© <span data-current-year></span> PROGRAMMATICA</span></footer>
   </body>
 </html>

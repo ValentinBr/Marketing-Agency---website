@@ -38,4 +38,4 @@ Campaign performance is not guaranteed. Results depend on the brief, budget, inv
 - [DSP audits and troubleshooting](../dsp-audits/)
 - [Programmatic planning and strategy](../programmatic-planning/)
 
-Contact: [Message Margareta Marza on LinkedIn](https://www.linkedin.com/in/margaretamarza/).
+Contact: [hello@programmatica.eu](mailto:hello@programmatica.eu).

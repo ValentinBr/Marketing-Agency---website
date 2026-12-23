@@ -102,10 +102,10 @@ Yes. Support is remote and built for collaboration with agencies across European
 
 ### How do we start?
 
-Send a short message through [LinkedIn](https://www.linkedin.com/in/margaretamarza/) with the type of support you need, the platform, and your expected timing. We can then discuss fit, scope, access, and a working arrangement.
+Send a short email to [hello@programmatica.eu](mailto:hello@programmatica.eu) with the type of support you need, the platform, and your expected timing. We can then discuss fit, scope, access, and a working arrangement.
 
 ## Contact
 
-For agencies that need programmatic support, [message Margareta on LinkedIn](https://www.linkedin.com/in/margaretamarza/). Tell her what your team needs covered and start with a straightforward conversation.
+For agencies that need programmatic support, [email hello@programmatica.eu](mailto:hello@programmatica.eu). Tell her what your team needs covered and start with a straightforward conversation.
 
 Website: [programmatica.eu](https://programmatica.eu/)

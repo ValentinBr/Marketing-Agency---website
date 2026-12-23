@@ -37,4 +37,4 @@ Share the DSP, participant experience level, team size, practical questions, and
 - [DSP audits and troubleshooting](../dsp-audits/)
 - [Programmatic trading support](../programmatic-trading-support/)
 
-Contact: [Message Margareta Marza on LinkedIn](https://www.linkedin.com/in/margaretamarza/).
+Contact: [hello@programmatica.eu](mailto:hello@programmatica.eu).

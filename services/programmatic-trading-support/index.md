@@ -37,4 +37,4 @@ Share what needs doing, why additional capacity is needed, the platform, and you
 - [DSP audits and troubleshooting](../dsp-audits/)
 - [Programmatic planning and strategy](../programmatic-planning/)
 
-Contact: [Message Margareta Marza on LinkedIn](https://www.linkedin.com/in/margaretamarza/).
+Contact: [hello@programmatica.eu](mailto:hello@programmatica.eu).

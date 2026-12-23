@@ -21,6 +21,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../motion.css?v=6" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -36,73 +37,79 @@
     </script>
     <script type="module" src="../../src/main.js"></script>
   </head>
-  <body>
+  <body class="service-page">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a>
       <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span></button>
       <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
-        <a href="../../#services">Services</a><a href="../../#approach">How it works</a><a href="../../#about">About</a><a class="nav-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Let’s talk <span aria-hidden="true">↗</span></a>
+        <a href="../../#services">Services</a><a href="../../#approach">How it works</a><a href="../../#about">About</a><a class="nav-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Let’s talk <span class="arrow" aria-hidden="true"></span></a>
       </nav>
     </header>
     <main id="main">
-      <section class="service-detail-hero section-shell">
-        <div>
-          <nav class="service-breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#services">Services</a><span aria-hidden="true">/</span><span aria-current="page">DSP audits</span></nav>
-          <p class="eyebrow"><span class="status-dot"></span> AN INDEPENDENT VIEW OF YOUR DSP SETUP</p>
-          <h1>DSP audits & troubleshooting</h1>
-          <p class="service-detail-lead">When campaign delivery, account setup, or platform choices need a closer look, get an independent programmatic review. The aim is to clarify what is happening and identify practical next steps—not to deliver a generic checklist.</p>
-          <div class="service-detail-actions"><a class="hero-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Discuss an audit <span aria-hidden="true">↗</span></a><p class="service-detail-note">A focused review can be scoped to a campaign, a specific delivery issue, or an agreed part of an account.</p></div>
+      <div class="film film-service" data-film data-shape="4">
+        <div class="film-stage"><canvas aria-hidden="true"></canvas></div>
+        <div class="film-scenes">
+          <section class="scene scene-hero">
+            <nav class="service-breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#services">Services</a><span aria-hidden="true">/</span><span aria-current="page">DSP audits</span></nav>
+            <p class="eyebrow"><span class="status-dot"></span> AN INDEPENDENT VIEW OF YOUR DSP SETUP</p>
+            <h1 aria-label="DSP audits & troubleshooting"><span aria-hidden="true"><span class="line"><span>DSP audits</span></span><span class="line"><span><em>&amp; troubleshooting</em></span></span></span></h1>
+            <p class="service-detail-lead">When campaign delivery, account setup, or platform choices need a closer look, get an independent programmatic review. The aim is to clarify what is happening and identify practical next steps—not to deliver a generic checklist.</p>
+            <div class="service-detail-actions"><a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss an audit <span class="arrow" aria-hidden="true"></span></a><p class="service-detail-note">A focused review can be scoped to a campaign, a specific delivery issue, or an agreed part of an account.</p></div>
+          </section>
         </div>
-        <aside class="service-summary-card" aria-label="A good fit when">
+      </div>
+
+      <div class="ribbon" aria-hidden="true"><div>Audit <em>·</em> Troubleshoot <em>·</em> Audit <em>·</em> Troubleshoot <em>·</em> Audit <em>·</em> Troubleshoot <em>·</em> Audit <em>·</em> Troubleshoot</div></div>
+
+      <aside class="service-summary-card section-shell" data-reveal aria-label="A good fit when">
           <p class="eyebrow"><span class="section-index">A GOOD FIT WHEN</span></p>
           <h2>You need to understand what to investigate next.</h2>
           <p>Bring a delivery concern, campaign setup question, or account implementation issue that could benefit from an experienced second look.</p>
         </aside>
-      </section>
 
       <section class="service-detail-section">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">01</span> POSSIBLE REVIEW AREAS</p><h2>Start with the question you need answered.</h2><p>The scope is agreed before access or analysis begins. The list below is a starting point, not a fixed audit checklist.</p></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">01</span> POSSIBLE REVIEW AREAS</p><h2>Start with the question you need answered.</h2><p>The scope is agreed before access or analysis begins. The list below is a starting point, not a fixed audit checklist.</p></div>
           <div class="service-detail-grid">
-            <article class="service-detail-item"><h3>Campaign setup and implementation</h3><p>Review selected campaign settings, structures, and implementation against the brief and information made available for the review.</p></article>
-            <article class="service-detail-item"><h3>Delivery and pacing concerns</h3><p>Look at reported delivery patterns, pacing, or campaign constraints to help distinguish likely causes from symptoms that need more evidence.</p></article>
-            <article class="service-detail-item"><h3>Audience and activation approach</h3><p>Discuss audience activation choices, available signals, and how the setup aligns with the campaign objective and agency brief.</p></article>
-            <article class="service-detail-item"><h3>Account or platform questions</h3><p>Review an agreed account implementation or operational question, drawing on DSP and SSP experience to inform the investigation.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Campaign setup and implementation</h3><p>Review selected campaign settings, structures, and implementation against the brief and information made available for the review.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Delivery and pacing concerns</h3><p>Look at reported delivery patterns, pacing, or campaign constraints to help distinguish likely causes from symptoms that need more evidence.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Audience and activation approach</h3><p>Discuss audience activation choices, available signals, and how the setup aligns with the campaign objective and agency brief.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Account or platform questions</h3><p>Review an agreed account implementation or operational question, drawing on DSP and SSP experience to inform the investigation.</p></article>
           </div>
-          <div class="service-boundary"><strong>Useful inputs:</strong> the question or symptoms, relevant campaign context, screenshots or exports where appropriate, and clear permission for any account access. Do not send passwords or unnecessary personal data over an unsecured channel.</div>
+          <div class="service-boundary" data-reveal><strong>Useful inputs:</strong> the question or symptoms, relevant campaign context, screenshots or exports where appropriate, and clear permission for any account access. Do not send passwords or unnecessary personal data over an unsecured channel.</div>
         </div>
       </section>
 
       <section class="service-detail-section">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">02</span> WHAT YOU CAN EXPECT</p><h2>Clear observations, bounded by the evidence.</h2></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">02</span> WHAT YOU CAN EXPECT</p><h2>Clear observations, bounded by the evidence.</h2></div>
           <div class="service-detail-process">
-            <article class="service-detail-step"><span>01 · FRAME</span><h3>Define the question</h3><p>Agree what is being reviewed, what access or materials are needed, the timeframe, and what falls outside scope.</p></article>
-            <article class="service-detail-step"><span>02 · REVIEW</span><h3>Assess the available information</h3><p>Review the agreed platform information, setup, delivery context, or materials and note where evidence is incomplete.</p></article>
-            <article class="service-detail-step"><span>03 · REPORT BACK</span><h3>Prioritise next steps</h3><p>Discuss observations, likely areas to investigate, and practical actions for your team to validate or take forward.</p></article>
+            <article class="service-detail-step" data-reveal><span>01 · FRAME</span><h3>Define the question</h3><p>Agree what is being reviewed, what access or materials are needed, the timeframe, and what falls outside scope.</p></article>
+            <article class="service-detail-step" data-reveal><span>02 · REVIEW</span><h3>Assess the available information</h3><p>Review the agreed platform information, setup, delivery context, or materials and note where evidence is incomplete.</p></article>
+            <article class="service-detail-step" data-reveal><span>03 · REPORT BACK</span><h3>Prioritise next steps</h3><p>Discuss observations, likely areas to investigate, and practical actions for your team to validate or take forward.</p></article>
           </div>
-          <p class="service-boundary"><strong>Important:</strong> an audit is a professional review of the agreed scope and available evidence, not a guarantee of campaign performance, platform compliance, or a complete independent verification of every system setting.</p>
+          <p class="service-boundary" data-reveal><strong>Important:</strong> an audit is a professional review of the agreed scope and available evidence, not a guarantee of campaign performance, platform compliance, or a complete independent verification of every system setting.</p>
         </div>
       </section>
 
       <section class="faq service-detail-section" aria-labelledby="service-faq-title">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">03</span> COMMON QUESTIONS</p><h2>Before we start.</h2></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">03</span> COMMON QUESTIONS</p><h2>Before we start.</h2></div>
           <div class="faq-list">
-            <details><summary>Do you need access to our DSP account?</summary><p>Not always. It depends on the issue and the evidence available. If account access is needed, the access method, permissions, period, and handling are agreed in advance; credentials should never be shared in plain text.</p></details>
-            <details><summary>Will an audit fix the issue for us?</summary><p>The engagement can include agreed follow-up support, but a review and implementation are separate scopes. We will clarify whether you need diagnosis, recommendations, hands-on changes, or a combination.</p></details>
-            <details><summary>Can you guarantee what the audit will find?</summary><p>No. Findings depend on the question, available data, platform visibility, and agreed review scope. Any conclusions will be bounded by that evidence.</p></details>
+            <details data-reveal><summary>Do you need access to our DSP account?</summary><p>Not always. It depends on the issue and the evidence available. If account access is needed, the access method, permissions, period, and handling are agreed in advance; credentials should never be shared in plain text.</p></details>
+            <details data-reveal><summary>Will an audit fix the issue for us?</summary><p>The engagement can include agreed follow-up support, but a review and implementation are separate scopes. We will clarify whether you need diagnosis, recommendations, hands-on changes, or a combination.</p></details>
+            <details data-reveal><summary>Can you guarantee what the audit will find?</summary><p>No. Findings depend on the question, available data, platform visibility, and agreed review scope. Any conclusions will be bounded by that evidence.</p></details>
           </div>
-          <nav class="service-related" aria-label="Related services"><a href="../programmatic-trading-support/">Trading support</a><a href="../programmatic-planning/">Planning & strategy</a><a href="../dsp-training/">DSP onboarding & training</a></nav>
+          <nav class="service-related" data-reveal aria-label="Related services"><a href="../programmatic-trading-support/">Trading support</a><a href="../programmatic-planning/">Planning & strategy</a><a href="../dsp-training/">DSP onboarding & training</a></nav>
         </div>
       </section>
 
       <section class="service-detail-cta section-shell" aria-labelledby="service-contact-title">
-        <div><h2>Have a DSP question you need to untangle?</h2><p>Message Margareta with the platform, the issue you are seeing, and what you have already checked. Avoid including confidential account details in an initial message.</p></div>
-        <a class="hero-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Message Margareta <span aria-hidden="true">↗</span></a>
+        <div><h2>Have a DSP question you need to untangle?</h2><p>Email Margareta with the platform, the issue you are seeing, and what you have already checked. Avoid including confidential account details in an initial message.</p></div>
+        <a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Email Margareta <span class="arrow" aria-hidden="true"></span></a>
       </section>
     </main>
-    <footer class="site-footer section-shell"><a class="wordmark footer-wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a><p>Independent by design. <span>Programmatic by nature.</span></p><a class="footer-link" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><span class="copyright">© <span data-current-year></span> PROGRAMMATICA</span></footer>
+    <footer class="site-footer section-shell"><a class="wordmark footer-wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a><p>Independent by design. <span>Programmatic by nature.</span></p><a class="footer-link" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">EMAIL <span class="arrow" aria-hidden="true"></span></a><span class="copyright">© <span data-current-year></span> PROGRAMMATICA</span></footer>
   </body>
 </html>
