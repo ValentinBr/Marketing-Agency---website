@@ -33,6 +33,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./motion.css?v=6" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -98,37 +99,53 @@
         <a href="#services">Services</a>
         <a href="#approach">How it works</a>
         <a href="#about">About</a>
-        <a class="nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+        <a class="nav-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Let’s talk <span class="arrow" aria-hidden="true"></span></a>
       </nav>
     </header>
 
     <main id="main">
-      <section class="hero section-shell" id="top" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <div class="eyebrow" data-reveal><span class="status-dot"></span> INDEPENDENT SPECIALIST · AGENCY PARTNER</div>
-          <h1 id="hero-title" data-reveal>Senior programmatic support. <span class="accent-word">Under your brand.</span></h1>
-          <div class="hero-bottom" data-reveal>
-            <p class="hero-intro">I help media and advertising agencies deliver programmatic campaigns when they need experienced hands—without adding permanent headcount.</p>
-            <a class="text-link" href="#services">Explore agency support <span aria-hidden="true">↓</span></a>
+      <div class="film" data-film>
+        <div class="film-stage"><canvas aria-hidden="true"></canvas><a class="dot-link" href="#services" tabindex="-1" aria-hidden="true"></a><nav class="film-rail" aria-label="Story parts"></nav></div>
+        <div class="film-scenes">
+          <section class="scene scene-hero" id="top" aria-labelledby="hero-title">
+            <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT SPECIALIST · AGENCY PARTNER</p>
+            <h1 id="hero-title" aria-label="Senior programmatic support. Under Your Brand."><span aria-hidden="true"><span class="line"><span>Senior programmatic</span></span><span class="line"><span>support.</span></span><span class="under-line"><span class="under">Under</span><span class="rotator-slot"><span class="rotator is-you" data-rotator>Your Brand</span></span></span></span></h1>
+            <div class="rotator-meta"><button type="button" data-rotator-pause>Pause</button><span>Company names are former employers, not endorsements.</span></div>
+            <p class="scene-text">I help media and advertising agencies deliver programmatic campaigns when they need experienced hands—without adding permanent headcount.</p>
+            <div class="scene-actions"><a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss an agency partnership <span class="arrow" aria-hidden="true"></span></a><span class="scene-hint">Move across the dots · click them to explore</span></div>
+          </section>
+          <div class="scene">
+            <h2>Too much noise,<br><em>too few hands.</em></h2>
+            <p class="scene-text">A new account, a stretched team, a delivery problem. Add senior support without adding a permanent role.</p>
+            <div class="scene-actions"><a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss an agency partnership <span class="arrow" aria-hidden="true"></span></a><a class="scene-link" href="#services">See all services <span aria-hidden="true">→</span></a></div>
           </div>
-          <a class="hero-cta" href="#contact">Discuss an agency partnership <span aria-hidden="true">↗</span></a>
+          <div class="scene">
+            <h2>Delivered under <em>your brand.</em></h2>
+            <p class="scene-text">You keep the client relationship and lead the strategy. I do the specialist work behind it.</p>
+            <div class="scene-actions"><a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss an agency partnership <span class="arrow" aria-hidden="true"></span></a><a class="scene-link" href="/services/white-label-programmatic/">Explore white-label <span aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="scene">
+            <h2>Trade <em>it.</em></h2>
+            <p class="scene-text">Campaign setup, pacing and delivery across Display &amp; Video 360, Amazon DSP, Adform and independent DSPs.</p>
+            <div class="scene-actions"><a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss an agency partnership <span class="arrow" aria-hidden="true"></span></a><a class="scene-link" href="/services/programmatic-trading-support/">Explore trading support <span aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="scene">
+            <h2>Optimise <em>it.</em></h2>
+            <p class="scene-text">Find what to fix or investigate next, and keep your team updated as agreed.</p>
+            <div class="scene-actions"><a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss an agency partnership <span class="arrow" aria-hidden="true"></span></a><a class="scene-link" href="/services/dsp-audits/">Explore DSP audits <span aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="scene">
+            <h2>Plan <em>it.</em></h2>
+            <p class="scene-text">Media plans, campaign approaches, audiences and Supply Path Optimisation, before or during delivery.</p>
+            <div class="scene-actions"><a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss an agency partnership <span class="arrow" aria-hidden="true"></span></a><a class="scene-link" href="/services/programmatic-planning/">Explore planning <span aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="scene">
+            <h2>Train <em>your team.</em></h2>
+            <p class="scene-text">Practical help with DSP onboarding and building your team’s programmatic confidence.</p>
+            <div class="scene-actions"><a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss an agency partnership <span class="arrow" aria-hidden="true"></span></a><a class="scene-link" href="/services/dsp-training/">Explore DSP training <span aria-hidden="true">→</span></a></div>
+          </div>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <div class="visual-label visual-label-top"><span>STRATEGY → CAMPAIGN DELIVERY</span><span>01 / 04</span></div>
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="orbit orbit-three"></div>
-          <div class="orbit-core"><span>P</span></div>
-          <div class="orbit-node node-one"><span class="node-icon">↗</span><span class="node-caption">PLAN</span></div>
-          <div class="orbit-node node-two"><span class="node-icon">◎</span><span class="node-caption">TRADE</span></div>
-          <div class="orbit-node node-three"><span class="node-icon">⌁</span><span class="node-caption">OPTIMISE</span></div>
-          <div class="orbit-node node-four"><span class="node-icon">✳</span></div>
-          <div class="orbit-node node-five"><span class="node-icon">+</span></div>
-          <div class="visual-coordinate">DISPLAY · VIDEO<br />MOBILE · DOOH</div>
-          <div class="visual-label visual-label-bottom"><span>EXPERIENCED TRADING. DIRECT PARTNERSHIP.</span></div>
-        </div>
-        <a class="scroll-cue" href="#experience"><span></span> EXPERIENCE AT A GLANCE</a>
-      </section>
+      </div>
 
       <section class="experience-strip section-shell" id="experience" aria-label="Experience at a glance">
         <div data-reveal><strong>10+</strong><span>years in programmatic</span></div>
@@ -136,6 +153,8 @@
         <div data-reveal><strong>300+</strong><span>simultaneous campaigns managed</span></div>
         <div data-reveal><strong>DSP + SSP</strong><span>hands-on perspective</span></div>
       </section>
+
+      <div class="ribbon" aria-hidden="true"><div>White-label <em>·</em> Trade <em>·</em> Audit <em>·</em> Plan <em>·</em> Train <em>·</em> White-label <em>·</em> Trade <em>·</em> Audit</div></div>
 
       <section class="services section-shell section-pad" id="services" aria-labelledby="services-title">
         <div class="section-heading" data-reveal>
@@ -157,10 +176,10 @@
               <li>Display, online video, mobile, and digital out-of-home</li>
               <li>Open-marketplace and programmatic-guaranteed activity</li>
             </ul>
-            <a class="service-link" href="#contact">Discuss ongoing support <span aria-hidden="true">↗</span></a>
+            <a class="service-link" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss ongoing support <span class="arrow" aria-hidden="true"></span></a>
           </article>
           <article class="service-card primary-service" data-reveal>
-            <div class="service-card-top"><span class="service-number">CORE PARTNERSHIP · 02</span><span class="service-icon" aria-hidden="true">↗</span></div>
+            <div class="service-card-top"><span class="service-number">CORE PARTNERSHIP · 02</span><span class="service-icon" aria-hidden="true"><span class="arrow" aria-hidden="true"></span></span></div>
             <p class="service-kicker">FLEXIBLE SPECIALIST CAPACITY</p>
             <h3><a href="/services/programmatic-trading-support/">Programmatic trading support</a></h3>
             <p>Add campaign capacity when your team is stretched, a new account is starting, or you need an experienced programmatic specialist on a defined project.</p>
@@ -169,7 +188,7 @@
               <li>Campaign implementation, optimisation, and troubleshooting</li>
               <li>Work embedded in your existing agency workflow</li>
             </ul>
-            <a class="service-link" href="#contact">Talk through a project <span aria-hidden="true">↗</span></a>
+            <a class="service-link" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Talk through a project <span class="arrow" aria-hidden="true"></span></a>
           </article>
         </div>
 
@@ -177,17 +196,17 @@
           <article class="support-service" data-reveal>
             <span class="support-index">03</span>
             <div><h3><a href="/services/dsp-audits/">DSP audits & troubleshooting</a></h3><p>Review campaign setups, delivery issues, audience approaches, and account implementation. Get a clear, independent view of what to fix or investigate next.</p></div>
-            <a href="/services/dsp-audits/" aria-label="Learn about DSP audits and troubleshooting">↗</a>
+            <a href="/services/dsp-audits/" aria-label="Learn about DSP audits and troubleshooting"><span class="arrow" aria-hidden="true"></span></a>
           </article>
           <article class="support-service" data-reveal>
             <span class="support-index">04</span>
             <div><h3><a href="/services/programmatic-planning/">Programmatic planning & strategy</a></h3><p>Shape media plans, campaign approaches, audiences, and Supply Path Optimisation with independent specialist input before or during delivery.</p></div>
-            <a href="/services/programmatic-planning/" aria-label="Learn about programmatic planning and strategy">↗</a>
+            <a href="/services/programmatic-planning/" aria-label="Learn about programmatic planning and strategy"><span class="arrow" aria-hidden="true"></span></a>
           </article>
           <article class="support-service" data-reveal>
             <span class="support-index">05</span>
             <div><h3><a href="/services/dsp-training/">DSP onboarding & team training</a></h3><p>Practical help with DSP onboarding and building your team’s programmatic confidence.</p></div>
-            <a href="/services/dsp-training/" aria-label="Learn about DSP onboarding and team training">↗</a>
+            <a href="/services/dsp-training/" aria-label="Learn about DSP onboarding and team training"><span class="arrow" aria-hidden="true"></span></a>
           </article>
         </div>
       </section>
@@ -204,7 +223,7 @@
           <p class="eyebrow"><span class="section-index">02</span> A STRAIGHTFORWARD WAY TO WORK</p>
           <h2 id="approach-title">Your team.<br />More <span class="serif-accent">firepower.</span></h2>
           <p>You retain the client relationship and lead the strategy. I provide specialist delivery behind the scenes—or join your team directly, depending on what the project needs.</p>
-          <a class="text-link light-link" href="#contact">Explore working together <span aria-hidden="true">↗</span></a>
+          <a class="text-link light-link" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Explore working together <span class="arrow" aria-hidden="true"></span></a>
         </div>
         <div class="approach-steps">
           <article class="approach-step" data-reveal><span class="step-number">01</span><div><h3>Scope the need</h3><p>We discuss your campaigns, capacity gap, platform, and preferred way of working.</p></div><span class="step-mark" aria-hidden="true">+</span></article>
@@ -224,7 +243,7 @@
             <div class="about-monogram" aria-hidden="true">MM</div>
             <p class="about-name">Margareta Marza</p>
             <p class="about-role">Senior Programmatic Specialist & Consultant</p>
-            <a href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span class="arrow" aria-hidden="true"></span></a>
             <p class="about-languages">English · Swedish · Romanian</p>
           </div>
           <div class="about-copy" data-reveal>
@@ -252,7 +271,7 @@
           <details data-reveal><summary>When should an agency outsource programmatic trading?</summary><p>It can help when workload temporarily exceeds in-house capacity, a new client or campaign needs additional hands, or the team needs specialist expertise without adding a permanent role. The right scope depends on the work and the support already in place.</p></details>
           <details data-reveal><summary>Which platforms and campaign formats are supported?</summary><p>Platform experience includes Display & Video 360, Amazon DSP, Adform, and other small independent DSPs. Campaign experience includes display, online video, mobile, digital out-of-home, open-marketplace, and programmatic-guaranteed activity. Fit depends on the specific account and project.</p></details>
           <details data-reveal><summary>Can you work remotely with an agency outside Sweden?</summary><p>Yes. Support is remote and built for collaboration with agencies across European and international markets. Previous experience includes campaigns in the Nordics and other European markets.</p></details>
-          <details data-reveal><summary>How do we start?</summary><p>Send a short message through LinkedIn with the type of support you need, the platform, and your expected timing. We can then discuss fit, scope, access, and a working arrangement.</p></details>
+          <details data-reveal><summary>How do we start?</summary><p>Send a short email to hello@programmatica.eu with the type of support you need, the platform, and your expected timing. We can then discuss fit, scope, access, and a working arrangement.</p></details>
         </div>
       </section>
 
@@ -262,7 +281,7 @@
           <p class="eyebrow"><span class="status-dot"></span> FOR AGENCIES THAT NEED PROGRAMMATIC SUPPORT</p>
           <h2 id="contact-title">Let’s talk about<br />your <span class="serif-accent">next campaign.</span></h2>
           <p>Tell me what your team needs covered. We can start with a straightforward conversation.</p>
-          <a class="contact-button" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Message Margareta on LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="contact-button" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Email hello@programmatica.eu <span class="arrow" aria-hidden="true"></span></a>
         </div>
         <div class="contact-meta"><span>INDEPENDENT · REMOTE · EUROPEAN MARKET EXPERIENCE</span><a href="#top">BACK TO TOP ↑</a></div>
       </section>
@@ -274,7 +293,7 @@
         <span>PROGRAMMATICA<span class="wordmark-period">.</span></span>
       </a>
       <p>Independent by design. <span>Programmatic by nature.</span></p>
-      <a class="footer-link" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+      <a class="footer-link" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">EMAIL <span class="arrow" aria-hidden="true"></span></a>
       <span class="copyright">© <span data-current-year></span> PROGRAMMATICA</span>
     </footer>
   </body>

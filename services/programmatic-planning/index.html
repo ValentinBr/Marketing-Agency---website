@@ -21,6 +21,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../motion.css?v=6" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -36,73 +37,79 @@
     </script>
     <script type="module" src="../../src/main.js"></script>
   </head>
-  <body>
+  <body class="service-page">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a>
       <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span></button>
       <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
-        <a href="../../#services">Services</a><a href="../../#approach">How it works</a><a href="../../#about">About</a><a class="nav-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Let’s talk <span aria-hidden="true">↗</span></a>
+        <a href="../../#services">Services</a><a href="../../#approach">How it works</a><a href="../../#about">About</a><a class="nav-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Let’s talk <span class="arrow" aria-hidden="true"></span></a>
       </nav>
     </header>
     <main id="main">
-      <section class="service-detail-hero section-shell">
-        <div>
-          <nav class="service-breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#services">Services</a><span aria-hidden="true">/</span><span aria-current="page">Programmatic planning</span></nav>
-          <p class="eyebrow"><span class="status-dot"></span> STRATEGY INFORMED BY DELIVERY EXPERIENCE</p>
-          <h1>Programmatic planning & strategy</h1>
-          <p class="service-detail-lead">Bring an independent programmatic perspective into campaign planning. Shape a practical activation approach, consider audience and supply choices, and connect the plan to the realities of campaign delivery.</p>
-          <div class="service-detail-actions"><a class="hero-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Discuss planning support <span aria-hidden="true">↗</span></a><p class="service-detail-note">Your agency remains responsible for client strategy and final recommendations unless a different scope is agreed.</p></div>
+      <div class="film film-service" data-film data-shape="5">
+        <div class="film-stage"><canvas aria-hidden="true"></canvas></div>
+        <div class="film-scenes">
+          <section class="scene scene-hero">
+            <nav class="service-breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#services">Services</a><span aria-hidden="true">/</span><span aria-current="page">Programmatic planning</span></nav>
+            <p class="eyebrow"><span class="status-dot"></span> STRATEGY INFORMED BY DELIVERY EXPERIENCE</p>
+            <h1 aria-label="Programmatic planning & strategy"><span aria-hidden="true"><span class="line"><span>Programmatic</span></span><span class="line"><span><em>planning &amp; strategy</em></span></span></span></h1>
+            <p class="service-detail-lead">Bring an independent programmatic perspective into campaign planning. Shape a practical activation approach, consider audience and supply choices, and connect the plan to the realities of campaign delivery.</p>
+            <div class="service-detail-actions"><a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss planning support <span class="arrow" aria-hidden="true"></span></a><p class="service-detail-note">Your agency remains responsible for client strategy and final recommendations unless a different scope is agreed.</p></div>
+          </section>
         </div>
-        <aside class="service-summary-card" aria-label="A good fit when">
+      </div>
+
+      <div class="ribbon" aria-hidden="true"><div>Plan <em>·</em> Strategy <em>·</em> Plan <em>·</em> Strategy <em>·</em> Plan <em>·</em> Strategy <em>·</em> Plan <em>·</em> Strategy</div></div>
+
+      <aside class="service-summary-card section-shell" data-reveal aria-label="A good fit when">
           <p class="eyebrow"><span class="section-index">A GOOD FIT WHEN</span></p>
           <h2>You want plans grounded in trading realities.</h2>
           <p>Get practical input before launch, when reviewing an existing approach, or when programmatic considerations need to be clearer in a broader media plan.</p>
         </aside>
-      </section>
 
       <section class="service-detail-section">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">01</span> PLANNING AREAS</p><h2>Turn objectives into an actionable approach.</h2><p>Planning support is tailored to the brief and the decisions your team needs to make. It can be a focused review or part of a broader campaign planning conversation.</p></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">01</span> PLANNING AREAS</p><h2>Turn objectives into an actionable approach.</h2><p>Planning support is tailored to the brief and the decisions your team needs to make. It can be a focused review or part of a broader campaign planning conversation.</p></div>
           <div class="service-detail-grid">
-            <article class="service-detail-item"><h3>Activation approach</h3><p>Consider how the campaign objective, formats, buying approach, and delivery requirements translate into programmatic activation choices.</p></article>
-            <article class="service-detail-item"><h3>Audience considerations</h3><p>Review audience approaches and available signals in relation to the brief, market, platform, and measurement plan.</p></article>
-            <article class="service-detail-item"><h3>Supply Path Optimisation</h3><p>Discuss supply-path questions and practical considerations for evaluating routes, transparency, and campaign setup within the information available.</p></article>
-            <article class="service-detail-item"><h3>Plan-to-delivery handoff</h3><p>Identify implementation assumptions, information gaps, or operational dependencies that should be resolved before campaign launch.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Activation approach</h3><p>Consider how the campaign objective, formats, buying approach, and delivery requirements translate into programmatic activation choices.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Audience considerations</h3><p>Review audience approaches and available signals in relation to the brief, market, platform, and measurement plan.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Supply Path Optimisation</h3><p>Discuss supply-path questions and practical considerations for evaluating routes, transparency, and campaign setup within the information available.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Plan-to-delivery handoff</h3><p>Identify implementation assumptions, information gaps, or operational dependencies that should be resolved before campaign launch.</p></article>
           </div>
-          <p class="service-boundary"><strong>Planning is collaborative:</strong> recommendations depend on the objectives, budget, market, inventory access, measurement, and data supplied by your team. No media outcome or performance result is guaranteed.</p>
+          <p class="service-boundary" data-reveal><strong>Planning is collaborative:</strong> recommendations depend on the objectives, budget, market, inventory access, measurement, and data supplied by your team. No media outcome or performance result is guaranteed.</p>
         </div>
       </section>
 
       <section class="service-detail-section">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">02</span> A WORKING SESSION OR DEFINED REVIEW</p><h2>Useful whether you are starting or refining.</h2></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">02</span> A WORKING SESSION OR DEFINED REVIEW</p><h2>Useful whether you are starting or refining.</h2></div>
           <div class="service-detail-process">
-            <article class="service-detail-step"><span>01 · CONTEXT</span><h3>Share the brief</h3><p>Clarify campaign objectives, audience, market, budget parameters, timing, client context, and the decisions that need support.</p></article>
-            <article class="service-detail-step"><span>02 · EXPLORE</span><h3>Review options</h3><p>Discuss activation, audience, supply, platform, and measurement considerations relevant to the specific plan.</p></article>
-            <article class="service-detail-step"><span>03 · ALIGN</span><h3>Agree practical next steps</h3><p>Summarise the assumptions, open questions, and agreed actions for your strategy and delivery teams to take forward.</p></article>
+            <article class="service-detail-step" data-reveal><span>01 · CONTEXT</span><h3>Share the brief</h3><p>Clarify campaign objectives, audience, market, budget parameters, timing, client context, and the decisions that need support.</p></article>
+            <article class="service-detail-step" data-reveal><span>02 · EXPLORE</span><h3>Review options</h3><p>Discuss activation, audience, supply, platform, and measurement considerations relevant to the specific plan.</p></article>
+            <article class="service-detail-step" data-reveal><span>03 · ALIGN</span><h3>Agree practical next steps</h3><p>Summarise the assumptions, open questions, and agreed actions for your strategy and delivery teams to take forward.</p></article>
           </div>
-          <p class="service-boundary"><strong>Scope can vary:</strong> the engagement may be a focused consultation, plan review, or planning support connected to later campaign delivery. Deliverables and meeting format are agreed in advance.</p>
+          <p class="service-boundary" data-reveal><strong>Scope can vary:</strong> the engagement may be a focused consultation, plan review, or planning support connected to later campaign delivery. Deliverables and meeting format are agreed in advance.</p>
         </div>
       </section>
 
       <section class="faq service-detail-section" aria-labelledby="service-faq-title">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">03</span> COMMON QUESTIONS</p><h2>Before we start.</h2></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">03</span> COMMON QUESTIONS</p><h2>Before we start.</h2></div>
           <div class="faq-list">
-            <details><summary>Is this a replacement for our agency strategy team?</summary><p>No. The service is designed to add focused programmatic expertise. Your agency retains ownership of the client relationship, strategy, and final recommendations unless another arrangement is explicitly agreed.</p></details>
-            <details><summary>Can you review a plan that is already in progress?</summary><p>Yes, subject to the brief and information available. We can agree a focused review of the programmatic approach, assumptions, and implementation considerations.</p></details>
-            <details><summary>Do you provide media forecasts or guaranteed reach?</summary><p>Any forecasting or reach estimate depends on suitable data, platform access, assumptions, and the agreed scope. Estimates are not guarantees; availability should be discussed for the specific brief.</p></details>
+            <details data-reveal><summary>Is this a replacement for our agency strategy team?</summary><p>No. The service is designed to add focused programmatic expertise. Your agency retains ownership of the client relationship, strategy, and final recommendations unless another arrangement is explicitly agreed.</p></details>
+            <details data-reveal><summary>Can you review a plan that is already in progress?</summary><p>Yes, subject to the brief and information available. We can agree a focused review of the programmatic approach, assumptions, and implementation considerations.</p></details>
+            <details data-reveal><summary>Do you provide media forecasts or guaranteed reach?</summary><p>Any forecasting or reach estimate depends on suitable data, platform access, assumptions, and the agreed scope. Estimates are not guarantees; availability should be discussed for the specific brief.</p></details>
           </div>
-          <nav class="service-related" aria-label="Related services"><a href="../white-label-programmatic/">Campaign management</a><a href="../programmatic-trading-support/">Trading support</a><a href="../dsp-audits/">DSP audits</a></nav>
+          <nav class="service-related" data-reveal aria-label="Related services"><a href="../white-label-programmatic/">Campaign management</a><a href="../programmatic-trading-support/">Trading support</a><a href="../dsp-audits/">DSP audits</a></nav>
         </div>
       </section>
 
       <section class="service-detail-cta section-shell" aria-labelledby="service-contact-title">
         <div><h2>Planning a programmatic campaign?</h2><p>Send the objective, market, timing, and the planning question you want to resolve. We can discuss an appropriate scope.</p></div>
-        <a class="hero-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Message Margareta <span aria-hidden="true">↗</span></a>
+        <a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Email Margareta <span class="arrow" aria-hidden="true"></span></a>
       </section>
     </main>
-    <footer class="site-footer section-shell"><a class="wordmark footer-wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a><p>Independent by design. <span>Programmatic by nature.</span></p><a class="footer-link" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><span class="copyright">© <span data-current-year></span> PROGRAMMATICA</span></footer>
+    <footer class="site-footer section-shell"><a class="wordmark footer-wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a><p>Independent by design. <span>Programmatic by nature.</span></p><a class="footer-link" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">EMAIL <span class="arrow" aria-hidden="true"></span></a><span class="copyright">© <span data-current-year></span> PROGRAMMATICA</span></footer>
   </body>
 </html>

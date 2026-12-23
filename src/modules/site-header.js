@@ -28,5 +28,23 @@ export const navigation = {
         closeMenu();
       }
     });
+
+    document.addEventListener("click", (event) => {
+      if (!nav.contains(event.target) && !menuToggle.contains(event.target)) {
+        closeMenu();
+      }
+    });
+
+    // on wide screens the menu button appears once the header has scrolled away
+    const wide = window.matchMedia("(min-width: 861px)");
+    const sync = () => {
+      const scrolled = window.scrollY > 90;
+      if (wide.matches && !scrolled && document.documentElement.classList.contains("is-scrolled")) {
+        closeMenu();
+      }
+      document.documentElement.classList.toggle("is-scrolled", scrolled);
+    };
+    window.addEventListener("scroll", sync, { passive: true });
+    sync();
   },
 };

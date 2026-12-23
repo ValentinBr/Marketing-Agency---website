@@ -21,6 +21,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../motion.css?v=6" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -40,73 +41,79 @@
     </script>
     <script type="module" src="../../src/main.js"></script>
   </head>
-  <body>
+  <body class="service-page">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a>
       <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span></button>
       <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
-        <a href="../../#services">Services</a><a href="../../#approach">How it works</a><a href="../../#about">About</a><a class="nav-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Let’s talk <span aria-hidden="true">↗</span></a>
+        <a href="../../#services">Services</a><a href="../../#approach">How it works</a><a href="../../#about">About</a><a class="nav-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Let’s talk <span class="arrow" aria-hidden="true"></span></a>
       </nav>
     </header>
     <main id="main">
-      <section class="service-detail-hero section-shell">
-        <div>
-          <nav class="service-breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#services">Services</a><span aria-hidden="true">/</span><span aria-current="page">White-label campaign management</span></nav>
-          <p class="eyebrow"><span class="status-dot"></span> FOR MEDIA & ADVERTISING AGENCIES</p>
-          <h1>White-label programmatic campaign management</h1>
-          <p class="service-detail-lead">Add experienced programmatic campaign delivery behind your agency brand. Your team stays in front of the client and leads strategy; I provide the agreed hands-on support inside your workflow.</p>
-          <div class="service-detail-actions"><a class="hero-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Discuss white-label support <span aria-hidden="true">↗</span></a><p class="service-detail-note">Independent, senior support scoped to your account, campaigns, and preferred way of working.</p></div>
+      <div class="film film-service" data-film data-shape="2">
+        <div class="film-stage"><canvas aria-hidden="true"></canvas></div>
+        <div class="film-scenes">
+          <section class="scene scene-hero">
+            <nav class="service-breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#services">Services</a><span aria-hidden="true">/</span><span aria-current="page">White-label campaign management</span></nav>
+            <p class="eyebrow"><span class="status-dot"></span> FOR MEDIA & ADVERTISING AGENCIES</p>
+            <h1 aria-label="White-label programmatic campaign management"><span aria-hidden="true"><span class="line"><span>White-label programmatic</span></span><span class="line"><span><em>campaign management</em></span></span></span></h1>
+            <p class="service-detail-lead">Add experienced programmatic campaign delivery behind your agency brand. Your team stays in front of the client and leads strategy; I provide the agreed hands-on support inside your workflow.</p>
+            <div class="service-detail-actions"><a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Discuss white-label support <span class="arrow" aria-hidden="true"></span></a><p class="service-detail-note">Independent, senior support scoped to your account, campaigns, and preferred way of working.</p></div>
+          </section>
         </div>
-        <aside class="service-summary-card" aria-label="A good fit when">
+      </div>
+
+      <div class="ribbon" aria-hidden="true"><div>White-label <em>·</em> Your brand <em>·</em> White-label <em>·</em> Your brand <em>·</em> White-label <em>·</em> Your brand <em>·</em> White-label <em>·</em> Your brand</div></div>
+
+      <aside class="service-summary-card section-shell" data-reveal aria-label="A good fit when">
           <p class="eyebrow"><span class="section-index">A GOOD FIT WHEN</span></p>
           <h2>Your client work needs more delivery capacity.</h2>
           <p>Use specialist support for ongoing accounts, new campaign launches, or a defined period when your internal team needs additional hands.</p>
         </aside>
-      </section>
 
       <section class="service-detail-section">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">01</span> WHAT THE SUPPORT CAN INCLUDE</p><h2>Campaign delivery that fits your agency.</h2><p>The exact scope is agreed around the brief, platform access, campaign requirements, and responsibilities your team wants to retain.</p></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">01</span> WHAT THE SUPPORT CAN INCLUDE</p><h2>Campaign delivery that fits your agency.</h2><p>The exact scope is agreed around the brief, platform access, campaign requirements, and responsibilities your team wants to retain.</p></div>
           <div class="service-detail-grid">
-            <article class="service-detail-item"><h3>Campaign setup and launch</h3><p>Support implementation against the agreed brief, including campaign structure, settings, and launch checks within the available platform and account access.</p></article>
-            <article class="service-detail-item"><h3>Audience and activation planning</h3><p>Help translate the agreed strategy into practical audience and activation choices for the campaign. Your agency remains responsible for client strategy and approvals.</p></article>
-            <article class="service-detail-item"><h3>Pacing and optimisation</h3><p>Monitor agreed delivery indicators and make or recommend optimisations within the authority and guardrails set at the start of the engagement.</p></article>
-            <article class="service-detail-item"><h3>Campaign updates</h3><p>Provide progress notes and campaign updates in the format and rhythm agreed with your team, for internal use or adaptation for the client.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Campaign setup and launch</h3><p>Support implementation against the agreed brief, including campaign structure, settings, and launch checks within the available platform and account access.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Audience and activation planning</h3><p>Help translate the agreed strategy into practical audience and activation choices for the campaign. Your agency remains responsible for client strategy and approvals.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Pacing and optimisation</h3><p>Monitor agreed delivery indicators and make or recommend optimisations within the authority and guardrails set at the start of the engagement.</p></article>
+            <article class="service-detail-item" data-reveal><h3>Campaign updates</h3><p>Provide progress notes and campaign updates in the format and rhythm agreed with your team, for internal use or adaptation for the client.</p></article>
           </div>
-          <div class="service-boundary"><strong>Formats and buying:</strong> experience includes display, online video, mobile, digital out-of-home, open-marketplace, and programmatic-guaranteed activity. Project fit depends on the platform, account, inventory, and brief.</div>
+          <div class="service-boundary" data-reveal><strong>Formats and buying:</strong> experience includes display, online video, mobile, digital out-of-home, open-marketplace, and programmatic-guaranteed activity. Project fit depends on the platform, account, inventory, and brief.</div>
         </div>
       </section>
 
       <section class="service-detail-section">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">02</span> HOW WE WORK TOGETHER</p><h2>Your client relationship stays yours.</h2></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">02</span> HOW WE WORK TOGETHER</p><h2>Your client relationship stays yours.</h2></div>
           <div class="service-detail-process">
-            <article class="service-detail-step"><span>01 · SCOPE</span><h3>Share the brief</h3><p>Discuss the account, campaign timeline, platform, delivery gap, and which work your team needs covered.</p></article>
-            <article class="service-detail-step"><span>02 · AGREE</span><h3>Set responsibilities</h3><p>Confirm deliverables, access, approvals, communication, and whether work is fully white-label or collaborative.</p></article>
-            <article class="service-detail-step"><span>03 · DELIVER</span><h3>Work in your process</h3><p>Campaign tasks and updates follow the agreed workflow, with scope changes discussed rather than assumed.</p></article>
+            <article class="service-detail-step" data-reveal><span>01 · SCOPE</span><h3>Share the brief</h3><p>Discuss the account, campaign timeline, platform, delivery gap, and which work your team needs covered.</p></article>
+            <article class="service-detail-step" data-reveal><span>02 · AGREE</span><h3>Set responsibilities</h3><p>Confirm deliverables, access, approvals, communication, and whether work is fully white-label or collaborative.</p></article>
+            <article class="service-detail-step" data-reveal><span>03 · DELIVER</span><h3>Work in your process</h3><p>Campaign tasks and updates follow the agreed workflow, with scope changes discussed rather than assumed.</p></article>
           </div>
-          <p class="service-boundary"><strong>Good to know:</strong> the agency retains its client relationship and leads strategy. Access, decision rights, timing, and any client-facing interaction are agreed before work begins.</p>
+          <p class="service-boundary" data-reveal><strong>Good to know:</strong> the agency retains its client relationship and leads strategy. Access, decision rights, timing, and any client-facing interaction are agreed before work begins.</p>
         </div>
       </section>
 
       <section class="faq service-detail-section" aria-labelledby="service-faq-title">
         <div class="section-shell">
-          <div class="service-detail-heading"><p class="eyebrow"><span class="section-index">03</span> COMMON QUESTIONS</p><h2 id="service-faq-title">Before we start.</h2></div>
+          <div class="service-detail-heading" data-reveal><p class="eyebrow"><span class="section-index">03</span> COMMON QUESTIONS</p><h2 id="service-faq-title">Before we start.</h2></div>
           <div class="faq-list">
-            <details><summary>Will you communicate directly with our client?</summary><p>That depends on the arrangement. The default white-label model keeps your agency as the client contact. Any direct interaction is discussed and agreed in advance.</p></details>
-            <details><summary>Can you support an existing account as well as a new launch?</summary><p>Potentially, yes. We first review the platform, account access, campaign state, timing, and the tasks you want covered to confirm scope and fit.</p></details>
-            <details><summary>Do you guarantee campaign results?</summary><p>No. Performance depends on factors including the brief, budget, inventory, audience, creative, measurement, and market conditions. The work focuses on agreed delivery and transparent optimisation, not guaranteed outcomes.</p></details>
+            <details data-reveal><summary>Will you communicate directly with our client?</summary><p>That depends on the arrangement. The default white-label model keeps your agency as the client contact. Any direct interaction is discussed and agreed in advance.</p></details>
+            <details data-reveal><summary>Can you support an existing account as well as a new launch?</summary><p>Potentially, yes. We first review the platform, account access, campaign state, timing, and the tasks you want covered to confirm scope and fit.</p></details>
+            <details data-reveal><summary>Do you guarantee campaign results?</summary><p>No. Performance depends on factors including the brief, budget, inventory, audience, creative, measurement, and market conditions. The work focuses on agreed delivery and transparent optimisation, not guaranteed outcomes.</p></details>
           </div>
-          <nav class="service-related" aria-label="Related services"><a href="../programmatic-trading-support/">Programmatic trading support</a><a href="../dsp-audits/">DSP audits</a><a href="../programmatic-planning/">Planning & strategy</a></nav>
+          <nav class="service-related" data-reveal aria-label="Related services"><a href="../programmatic-trading-support/">Programmatic trading support</a><a href="../dsp-audits/">DSP audits</a><a href="../programmatic-planning/">Planning & strategy</a></nav>
         </div>
       </section>
 
       <section class="service-detail-cta section-shell" aria-labelledby="service-contact-title">
-        <div><h2 id="service-contact-title">Need delivery capacity under your brand?</h2><p>Send a short LinkedIn message with the campaign type, platform, timing, and the support your team needs. We can discuss fit and scope from there.</p></div>
-        <a class="hero-cta" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">Message Margareta <span aria-hidden="true">↗</span></a>
+        <div><h2 id="service-contact-title">Need delivery capacity under your brand?</h2><p>Send a short email with the campaign type, platform, timing, and the support your team needs. We can discuss fit and scope from there.</p></div>
+        <a class="hero-cta" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">Email Margareta <span class="arrow" aria-hidden="true"></span></a>
       </section>
     </main>
-    <footer class="site-footer section-shell"><a class="wordmark footer-wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a><p>Independent by design. <span>Programmatic by nature.</span></p><a class="footer-link" href="https://www.linkedin.com/in/margaretamarza/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><span class="copyright">© <span data-current-year></span> PROGRAMMATICA</span></footer>
+    <footer class="site-footer section-shell"><a class="wordmark footer-wordmark" href="../../" aria-label="Programmatica home"><span class="wordmark-mark" aria-hidden="true">P</span><span>PROGRAMMATICA<span class="wordmark-period">.</span></span></a><p>Independent by design. <span>Programmatic by nature.</span></p><a class="footer-link" href="mailto:hello@programmatica.eu?subject=Agency%20partnership">EMAIL <span class="arrow" aria-hidden="true"></span></a><span class="copyright">© <span data-current-year></span> PROGRAMMATICA</span></footer>
   </body>
 </html>

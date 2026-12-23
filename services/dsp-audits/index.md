@@ -39,4 +39,4 @@ Share the platform, the issue you are seeing, what you have already checked, and
 - [Programmatic planning and strategy](../programmatic-planning/)
 - [DSP onboarding and team training](../dsp-training/)
 
-Contact: [Message Margareta Marza on LinkedIn](https://www.linkedin.com/in/margaretamarza/).
+Contact: [hello@programmatica.eu](mailto:hello@programmatica.eu).

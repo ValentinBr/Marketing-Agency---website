@@ -35,4 +35,4 @@ Engagements can be a focused consultation, plan review, or planning support conn
 - [Programmatic trading support](../programmatic-trading-support/)
 - [DSP audits and troubleshooting](../dsp-audits/)
 
-Contact: [Message Margareta Marza on LinkedIn](https://www.linkedin.com/in/margaretamarza/).
+Contact: [hello@programmatica.eu](mailto:hello@programmatica.eu).
